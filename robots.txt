@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+# Private proposal preview for 105Cafe Chigasaki.
